@@ -82,7 +82,7 @@ export default function Component() {
             <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 mt-4 w-full px-4 sm:px-0">
               {/* Book a Call Button - Primary */}
               <Link
-                href="https://calendly.com/xharish52/30min"
+                href="/book-meeting"
                 className="flex items-center justify-center rounded-full border-[1.5px] border-transparent hover:opacity-90 transition-all duration-300 relative overflow-hidden group w-full sm:w-auto min-w-[160px] sm:min-w-[205px]"
                 style={{
                   height: "48px",

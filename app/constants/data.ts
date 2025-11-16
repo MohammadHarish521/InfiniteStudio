@@ -60,21 +60,7 @@ export const services: Service[] = [
 ];
 
 export const team: TeamMember[] = [
-  {
-    name: "Mohammad Harish",
-    role: "Founder InfiniteStudiosX |  Ex crackeddevs",
-    achievements: ["Building InfiniteStudiosX", "Based in Kanpur, India"],
-    image: "/harish.png",
-    connect: "https://x.com/Harish_52",
-  },
-
-  {
-    name: "Manan Arora",
-    role: "Co-Founder InfiniteStudiosX",
-    achievements: ["Building InfiniteStudiosX", "Based in India"],
-    image: "/manan.jpg",
-    connect: "https://x.com/Manancode",
-  },
+  // Team members will be added here
 ];
 
 export const pricingPlans: PricingPlan[] = [
