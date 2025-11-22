@@ -1,5 +1,6 @@
 "use client";
 
+import { InlineWidget } from "react-calendly";
 import { Navbar } from "../components/Navbar";
 
 const Book = () => {
@@ -34,9 +35,12 @@ const Book = () => {
 
         {/* Calendar Widget */}
         <div className="rounded-2xl bg-[#0A0A0A] border border-zinc-800 p-4 md:p-8">
-          <div className="flex items-center justify-center h-[700px] text-zinc-400">
-            <p>Calendar integration will be configured here</p>
-          </div>
+          <InlineWidget
+            url="https://calendly.com/mananarorawork/project-discussion"
+            styles={{
+              height: "700px",
+            }}
+          />
         </div>
       </div>
     </div>

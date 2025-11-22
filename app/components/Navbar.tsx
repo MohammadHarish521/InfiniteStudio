@@ -138,7 +138,8 @@ export function Navbar() {
           {/* Desktop Book a Call Button */}
           <div className="hidden md:flex justify-end">
             <Link
-              href="/book-meeting"
+              href="https://calendly.com/xharish52/30min"
+              target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center rounded-full border-[1.5px] border-zinc-700/50 hover:border-zinc-600/70 hover:opacity-90 transition-all duration-300 relative overflow-hidden group"
               style={{
@@ -232,7 +233,8 @@ export function Navbar() {
               Projects
             </Link>
             <Link
-              href="/book-meeting"
+              href="https://calendly.com/xharish52/30min"
+              target="_blank"
               rel="noopener noreferrer"
               onClick={closeMenu}
               className="flex items-center justify-center rounded-full border-[1.5px] border-zinc-700/50 hover:border-zinc-600/70 hover:opacity-90 transition-all duration-300 relative overflow-hidden group mt-4"

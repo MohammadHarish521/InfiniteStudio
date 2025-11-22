@@ -73,10 +73,10 @@ export default function Footer() {
                 </span>
               </h3>
               <Link
-                href="mailto:contact@example.com"
+                href="mailto:xharish52@gmail.com"
                 className="text-zinc-400 hover:text-white transition-colors flex items-center gap-2 text-sm"
               >
-                contact@example.com
+                xharish52@gmail.com
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>
